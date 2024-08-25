@@ -4,7 +4,7 @@
 
 ***
 
-Neste projeto será desenvolvido a modelagem de um sistema ERP, simplificado, para a empresa fictícia Mobile Electronics. 
+Neste projeto será desenvolvido a modelagem de um sistema ERP, simplificado, para a empresa **fictícia Mobile Electronics**. 
 
 ***
 
