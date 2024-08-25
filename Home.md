@@ -1,6 +1,6 @@
 ***
 
-# **Bem vindo a página do _Projeto de ERP_ do grupo _Codex_!**
+# **Bem vindo a página do Projeto de ERP do grupo Codex!**
 
 ***
 
