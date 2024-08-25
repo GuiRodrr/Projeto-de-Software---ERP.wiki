@@ -1,6 +1,6 @@
 ***
 
-# **Bem vindo a página do Projeto de ERP (Enterprise Resource Planning) do grupo Codex.**
+# **Bem vindo a página do Projeto de ERP (Enterprise Resource Planning) do grupo Codex!**
 
 ***
 
