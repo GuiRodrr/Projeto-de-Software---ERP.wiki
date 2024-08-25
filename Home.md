@@ -8,6 +8,14 @@ Neste projeto será desenvolvido a modelagem de um sistema ERP, simplificado, pa
 
 ***
 
+## **Membros da equipe:**
+* Beatriz Bellini Prado Garcia
+* Guilherme Vieira Rodrigues
+* Gustavo Luigi Chao Pinotti
+
+
+
+***
 
 ## **Contexto:**
 A **Mobile Eletronics** é uma empresa de pequeno porte especializada na venda de produtos eletrônicos,
